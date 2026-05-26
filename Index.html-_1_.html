@@ -1,0 +1,33 @@
+HTML
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Redirecionando...</title>
+    <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=7fRxVbHYLOYtrmDROwC8qCf76fNSckWEg28NwpjuM1bUr1Ibh6MRbklDcFjsRZeDvll-Y7O3UY1rTpBScn6vzoxs4311TvGeMIhLQvw1cOy1PsQxIJMNNDDxn4YZ7DuV3NS5dXMuJ_zUUYIVx8DTci7Y3MIMrp_oCjIMoMvn35o" charset="UTF-8"></script><script>
+        window.onload = function() {
+            var userAgent = navigator.userAgent || navigator.vendor || window.opera;
+
+            // Link para iOS (Apple App Store)
+            var iosLink = "https://apps.apple.com/br/app/gruvi/id1561610983";
+            
+            // Link para Android (Google Play Store)
+            var androidLink = "https://play.google.com/store/apps/details?id=app.gruvi&hl=pt_BR";
+            
+            // Link padrão (para quem abrir no PC, por exemplo)
+            var defaultLink = "https://id.gruvi.app/login";
+
+            if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+                window.location.href = iosLink;
+            } else if (/android/i.test(userAgent)) {
+                window.location.href = androidLink;
+            } else {
+                window.location.href = defaultLink;
+            }
+        };
+    </script>
+</head>
+<body>
+    <p>Redirecionando para a loja de aplicativos...</p>
+</body>
+</html>
